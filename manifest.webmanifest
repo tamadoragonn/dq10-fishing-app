@@ -1,0 +1,16 @@
+{
+  "name": "DQ10 釣りの冒険手帳",
+  "short_name": "釣り冒険手帳",
+  "description": "DQ10の釣り65種類達成をサポートするチェックアプリ",
+  "lang": "ja",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f3df",
+  "theme_color": "#1766a8",
+  "prefer_related_applications": false,
+  "icons": [
+    {"src":"icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
